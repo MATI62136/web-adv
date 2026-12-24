@@ -16,6 +16,7 @@
             background-color: rgb(255, 255, 255);
             height: 80px;
             align-items: center;
+            box-shadow: inset 0px 10px 50px rgb(156, 156, 156);
         }
         nav a{
             color: rgb(0, 0, 0);
@@ -26,23 +27,41 @@
             width: 100px;
             margin-left: 350px;
             border: rgb(155, 0, 155) solid 2px;
-            background-color: rgb(0, 0, 0);
+            background: linear-gradient(black, rgb(39, 39, 39));
+            color: white;
+            font-family: 'Courier New', Courier, monospace;
+            font-size: 16px;
+            border-radius: 0px 10px 0px 20px;
+            box-shadow: 10px 0 0 0 125px rgb(black 25px);
+            cursor: pointer;
         }
         nav img{
             height: 90px;
+            cursor: pointer;
         }
-        nav a button{
+        .btna{
             display: flex;
-            justify-content: space-between;
+            justify-content: space-evenly;
+            gap: 300px;
+            align-items: center;
+        }
+        nav a{
+            font-family: 'Courier New', Courier, monospace;
+            font-weight: bolder;
+            text-decoration: underline;
+            /* border: 1px black solid; */
         }
     </style>
 </head>
 <body>
     <nav>
         <img src="https://s3-alpha.figma.com/hub/file/1913095808/a7bdc469-cd70-4ea1-bb57-b59204ad8182-cover.png" alt="">
-        <button>DOWNLOAD</button>
-        <a href="">Plans</a>
-        <a href="">Support</a>
+        <div class="btna">
+            <button>DOWNLOAD</button>
+            <a href="">Plans</a>
+            <a href="">Support</a>    
+        </div>
+        
     </nav>
     <h1>Electrogi</h1>
     <H3><i>the future of the world.</i></H3>
